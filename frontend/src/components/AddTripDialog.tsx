@@ -24,7 +24,9 @@ interface Props {
 type Point = { lat: number; lng: number };
 type Target = "pickup" | "destination";
 
-const MAP_FILE = "/egypt.pmtiles"; // Local map file
+// alexandria or egypt
+// ignored egypt for now because it so big, and github refuse to upload it
+const MAP_FILE = "/alexandria.pmtiles"; // Local map file
 const ALEXANDRIA: Point = { lat: 31.2001, lng: 29.9187 };
 
 function pinIcon(fill: string, stroke: string) {
